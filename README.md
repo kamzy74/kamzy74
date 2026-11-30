@@ -1,12 +1,10 @@
 ## Hi there! 👋
 
-I'm Kamilah, an AI engineer and founder in the Bay Area, finishing my Master of Development Engineering at UC Berkeley with a concentration in AI and data analytics.
+I'm Kamilah, an AI engineer and founder in the Bay Area, finishing my Master of Development Engineering at UC Berkeley with a concentration in AI and data analytics. I'm looking for roles in software engineering, forward deployed engineering, AI engineering, GTM, and product management.
 
-I'm currently building **Traka**, a WhatsApp AI assistant that helps informal business owners in Nigeria keep track of their money, and co-founding **Aether**, an energy storage startup for Sub-Saharan Africa that won UC Berkeley's Big Ideas Competition. On the side I built the **Berkeley Tuition Remission Calculator**, which around 2,000 grad students have used to figure out what they actually owe each semester.
+I'm fascinated by how AI can be leveraged to build impactful systems and products that change people's lives, especially in the Global South, and lately that has deepened my interest in AI safety and governance.
 
-Previously, I worked in business development at HEC Paris in Doha, where I spent a lot of my time in SQL and built the dashboards our corporate clients relied on. Before that I founded **EZ Drip**, a secondhand clothing marketplace I built myself and grew from Qatar into Saudi Arabia.
-
-I'm drawn to technology that actually works for people in the Global South, and lately that has pulled me toward AI safety and governance, which I explore as a BASE Fellow and write about on my blog.
+Outside of work, I make TikToks as @kamilahcodes to help women and girls new to data science and AI feel like they belong in the field. In my free time, I enjoy outdoor and active pursuits like surfing, roller skating, and playing basketball.
 
 Let's connect!
 
