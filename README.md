@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there! 👋
 
-<!--
-**kamzy74/kamzy74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Kamilah, an AI engineer and founder in the Bay Area, finishing my Master of Development Engineering at UC Berkeley with a concentration in AI and data analytics.
 
-Here are some ideas to get you started:
+I'm currently building **Traka**, a WhatsApp AI assistant that helps informal business owners in Nigeria keep track of their money, and co-founding **Aether**, an energy storage startup for Sub-Saharan Africa that won UC Berkeley's Big Ideas Competition. On the side I built the **Berkeley Tuition Remission Calculator**, which around 2,000 grad students have used to figure out what they actually owe each semester.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Previously, I worked in business development at HEC Paris in Doha, where I spent a lot of my time in SQL and built the dashboards our corporate clients relied on. Before that I founded **EZ Drip**, a secondhand clothing marketplace I built myself and grew from Qatar into Saudi Arabia.
+
+I'm drawn to technology that actually works for people in the Global South, and lately that has pulled me toward AI safety and governance, which I explore as a BASE Fellow and write about on my blog.
+
+Let's connect!
+
+[![Website](https://img.shields.io/badge/Website-kamilahidris.com-black?style=flat)](https://kamilahidris.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kamilah--idris-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamilah-idris/)
